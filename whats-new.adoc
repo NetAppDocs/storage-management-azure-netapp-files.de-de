@@ -18,10 +18,12 @@ Informieren Sie sich über die Neuerungen bei Azure NetApp Files in der NetApp C
 
 
 
+[[06-october-2025]]
 == 06. Oktober 2025
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP heißt jetzt NetApp Console
 
 BlueXP wurde umbenannt und neu gestaltet, um seine Rolle bei der Verwaltung Ihrer Dateninfrastruktur besser widerzuspiegeln.
@@ -32,20 +34,24 @@ Einzelheiten zu den Änderungen finden Sie im https://docs.netapp.com/us-en/blue
 
 
 
+[[13-january-2025]]
 == 13. Januar 2025
 
 
 
+[[network-features-now-supported-in-bluexp]]
 === Netzwerkfunktionen werden jetzt in BlueXP unterstützt
 
 Beim Konfigurieren eines Volumes in Azure NetApp Files von BlueXP können Sie jetzt Netzwerkfunktionen angeben. Dies entspricht der Funktionalität, die in nativen Azure NetApp Files verfügbar ist.
 
 
 
+[[12-june-2024]]
 == 12. Juni 2024
 
 
 
+[[new-permission-required]]
 === Neue Berechtigung erforderlich
 
 Zum Verwalten von Azure NetApp Files Volumes von BlueXP aus ist jetzt die folgende Berechtigung erforderlich:
@@ -60,30 +66,36 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.htm
 
 
 
+[[22-april-2024]]
 == 22. April 2024
 
 
 
+[[volume-templates-no-longer-supported]]
 === Volume-Vorlagen werden nicht mehr unterstützt
 
 Sie können kein Volume mehr aus einer Vorlage erstellen. Diese Aktion war mit dem BlueXP -Korrekturdienst verknüpft, der nicht mehr verfügbar ist.
 
 
 
+[[11-april-2021]]
 == 11. April 2021
 
 
 
+[[support-for-volume-templates]]
 === Unterstützung für Volume-Vorlagen
 
 Mit einem neuen Anwendungsvorlagendienst können Sie eine Volumevorlage für Azure NetApp Files einrichten.  Die Vorlage sollte Ihnen die Arbeit erleichtern, da bestimmte Volume-Parameter bereits in der Vorlage definiert sind, z. B. Kapazitätspool, Größe, Protokoll, VNet und Subnetz, in dem sich das Volume befinden soll, und mehr.  Wenn ein Parameter bereits vordefiniert ist, können Sie einfach zum nächsten Lautstärkeparameter springen.
 
 
 
+[[8-march-2021]]
 == 8. März 2021
 
 
 
+[[dynamically-change-service-levels]]
 === Service-Level dynamisch ändern
 
 Sie können jetzt das Servicelevel für ein Volume dynamisch ändern, um den Workload-Anforderungen gerecht zu werden und Ihre Kosten zu optimieren.  Das Volume wird ohne Auswirkungen auf das Volume in den anderen Kapazitätspool verschoben.
@@ -92,10 +104,12 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-manage-volumes.html
 
 
 
+[[3-august-2020]]
 == 3. August 2020
 
 
 
+[[azure-netapp-files-set-up-and-management]]
 === Einrichtung und Verwaltung von Azure NetApp Files
 
 Richten Sie Azure NetApp Files direkt über Cloud Manager ein und verwalten Sie sie.  Nachdem Sie ein Azure NetApp Files System erstellt haben, können Sie die folgenden Aufgaben ausführen:
@@ -112,10 +126,12 @@ Die Möglichkeit, Azure NetApp Files direkt aus Cloud Manager zu erstellen und z
 
 
 
+[[5-april-2020]]
 == 5. April 2020
 
 
 
+[[data-migration-to-azure-netapp-files]]
 === Datenmigration zu Azure NetApp Files
 
 Sie können jetzt NFS- oder SMB-Daten direkt von Cloud Manager zu Azure NetApp Files migrieren.  Die Datensynchronisierung erfolgt über BlueXP copy and sync.

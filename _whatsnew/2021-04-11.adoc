@@ -4,6 +4,7 @@
 
 
 
+[[support-for-volume-templates]]
 === Unterstützung für Volume-Vorlagen
 
 Mit einem neuen Anwendungsvorlagendienst können Sie eine Volumevorlage für Azure NetApp Files einrichten.  Die Vorlage sollte Ihnen die Arbeit erleichtern, da bestimmte Volume-Parameter bereits in der Vorlage definiert sind, z. B. Kapazitätspool, Größe, Protokoll, VNet und Subnetz, in dem sich das Volume befinden soll, und mehr.  Wenn ein Parameter bereits vordefiniert ist, können Sie einfach zum nächsten Lautstärkeparameter springen.

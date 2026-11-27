@@ -18,6 +18,8 @@ Die NetApp Console benötigt Berechtigungen zum Einrichten und Verwalten von Azu
 
 
 
+[[step-1-create-the-application]]
+[[create-AD-application]]
 == Schritt 1: Erstellen der Anwendung
 
 Erstellen Sie eine Microsoft Entra-Anwendung und einen Dienstprinzipal, den die Konsole für die rollenbasierte Zugriffskontrolle verwenden kann.
@@ -69,6 +71,7 @@ Ihre AD-Anwendung ist jetzt eingerichtet und Sie sollten die Anwendungs-ID (Clie
 
 
 
+[[step-2-assign-the-app-to-a-role]]
 == Schritt 2: Weisen Sie der App eine Rolle zu
 
 Sie müssen den Dienstprinzipal an Ihr Azure-Abonnement binden und ihm eine benutzerdefinierte Rolle mit den erforderlichen Berechtigungen zuweisen.
@@ -138,6 +141,7 @@ Der Dienstprinzipal für die Konsole verfügt jetzt über die erforderlichen Azu
 
 
 
+[[step-3-add-the-credentials-to-the-console]]
 == Schritt 3: Fügen Sie die Anmeldeinformationen zur Konsole hinzu
 
 Wenn Sie das Azure NetApp Files -System erstellen, werden Sie aufgefordert, die mit dem Dienstprinzipal verknüpften Anmeldeinformationen auszuwählen.  Sie müssen diese Anmeldeinformationen zur Konsole hinzufügen, bevor Sie das System erstellen.

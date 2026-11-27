@@ -18,6 +18,7 @@ Azure NetApp Files ermöglicht es Unternehmen, ihre leistungsintensiven und late
 
 
 
+[[features]]
 == Features
 
 * Die Unterstützung mehrerer Protokolle ermöglicht die nahtlose Ausführung von Linux- und Windows-Anwendungen per „Lift & Shift“ in Azure.
@@ -27,6 +28,7 @@ Azure NetApp Files ermöglicht es Unternehmen, ihre leistungsintensiven und late
 
 
 
+[[additional-features-in-the-netapp-console]]
 === Zusätzliche Funktionen in der NetApp Console
 
 * Migrieren Sie NFS- oder SMB-Daten direkt von der NetApp Console zu Azure NetApp Files .  Datenmigrationen werden durch NetApp Copy and Sync unterstützt.
@@ -41,6 +43,7 @@ https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.htm
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 Auf Azure NetApp Files kann über die NetApp Console zugegriffen werden.
@@ -53,6 +56,7 @@ Erfahren Sie mehr über dielink:https://docs.netapp.com/us-en/bluexp-setup-admin
 
 
 
+[[cost]]
 == Kosten
 
 https://azure.microsoft.com/pricing/details/netapp/["Preise für Azure NetApp Files anzeigen"^]
@@ -61,18 +65,21 @@ Abonnement und Abrechnung werden vom Azure NetApp Files Dienst verwaltet, nicht 
 
 
 
+[[supported-regions]]
 == Unterstützte Regionen
 
 https://bluexp.netapp.com/cloud-volumes-global-regions["Anzeigen der unterstützten Azure-Regionen"^]
 
 
 
+[[getting-help]]
 == Hilfe bekommen
 
 Verwenden Sie bei technischen Supportproblemen im Zusammenhang mit Azure NetApp Files das Azure-Portal, um eine Supportanfrage an Microsoft zu senden.  Wählen Sie Ihr zugehöriges Microsoft-Abonnement aus und wählen Sie unter *Speicher* den Dienstnamen * Azure NetApp Files* aus.  Geben Sie die restlichen Informationen ein, die zum Erstellen Ihrer Microsoft-Supportanfrage erforderlich sind.
 
 
 
+[[related-links]]
 == Weiterführende Links
 
 * link:https://bluexp.netapp.com/azure-netapp-files["NetApp Console -Konsolenwebsite: Azure NetApp Files"^]

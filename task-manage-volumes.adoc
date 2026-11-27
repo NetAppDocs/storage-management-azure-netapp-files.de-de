@@ -18,6 +18,7 @@ Sie können vorhandene Volumes verwalten, wenn sich Ihr Speicherbedarf ändert. 
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == Bearbeiten der Größe und Tags eines Volumes
 
 Nachdem Sie ein Volume erstellt haben, können Sie dessen Größe und Tags jederzeit ändern.
@@ -31,6 +32,7 @@ Nachdem Sie ein Volume erstellt haben, können Sie dessen Größe und Tags jeder
 
 
 
+[[change-the-volumes-service-level]]
 == Ändern Sie den Servicelevel des Volumes
 
 Nachdem Sie ein Volume erstellt haben, können Sie den Servicelevel jederzeit ändern, solange der Zielkapazitätspool bereits vorhanden ist.
@@ -47,6 +49,7 @@ Das Volume wird ohne Auswirkungen auf das Volume in den anderen Kapazitätspool 
 
 
 
+[[manage-snapshot-copies]]
 == Verwalten von Snapshot-Kopien
 
 Snapshot-Kopien stellen eine zeitpunktbezogene Kopie Ihres Volumes bereit.  Erstellen Sie Snapshot-Kopien, stellen Sie die Daten auf einem neuen Volume wieder her und löschen Sie Snapshot-Kopien.
@@ -65,6 +68,7 @@ Snapshot-Kopien stellen eine zeitpunktbezogene Kopie Ihres Volumes bereit.  Erst
 
 
 
+[[delete-volumes]]
 == Volumes löschen
 
 Löschen Sie die Volumes, die Sie nicht mehr benötigen.
